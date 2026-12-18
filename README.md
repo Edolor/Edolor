@@ -11,7 +11,7 @@ I build LLM agents and the evaluation suites that decide whether they are ready 
 - **Grounded extraction.** Parsers and review assistants that quote the source line for every fact they return, and drop what they cannot quote.
 - **LLM security.** My MSc thesis at Ontario Tech (completed 2026) tested how easily an LLM acting as a judge can be manipulated, and how to defend it.
 
-## Public projects
+## Projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
