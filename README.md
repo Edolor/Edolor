@@ -5,8 +5,8 @@ I build LLM agents and the tests that decide whether they are ready to ship. I'm
 [aghoghomena.com](https://www.aghoghomena.com) · [Case studies](https://www.aghoghomena.com/work) · [Writing](https://www.aghoghomena.com/writing) · [LinkedIn](https://www.linkedin.com/in/aghoghomena-akasukpe/)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="840" alt="Agents: MCP, LangGraph, LangChain, CrewAI, Vertex AI. Data and ops: PostgreSQL, MongoDB, Docker, Kubernetes, Terraform, GitHub Actions, OpenTelemetry, Prometheus, Grafana. Languages: Python, TypeScript, C#, Go. Web: Next.js, React, Vue, FastAPI, Django, Laravel, .NET, Electron.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+  <img src="assets/tools-light.svg" width="840" alt="Agents: MCP, LangGraph, LangChain, CrewAI, Vertex AI. Data and ops: PostgreSQL, MongoDB, Docker, Kubernetes, Terraform, GitHub Actions, OpenTelemetry, Prometheus, Grafana. Languages: Python, TypeScript, C#, Go. Web: Next.js, React, Vue, FastAPI, Django, Laravel, .NET, Electron.">
 </picture>
 
 ## Built on my own time
