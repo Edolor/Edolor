@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214" role="img" aria-label="Aghoghomena (Mena) Akasukpe. Forward Deployed AI Engineer, Farpoint Technologies, Greater Toronto Area. LLM agents, evaluation, AI security.">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}</style>
+<text x="0" y="46" font-size="36" font-weight="700" letter-spacing="-0.6" fill="#1f2328">Aghoghomena (Mena) Akasukpe</text>
+<text x="0" y="78" font-size="16" fill="#59636e">Forward Deployed AI Engineer at Farpoint Technologies  ·  Greater Toronto Area</text>
+<line x1="0" x2="840" y1="106" y2="106" stroke="#d1d9e0"/>
+<text x="0.0" y="142" font-size="12" font-weight="600" letter-spacing="1.2" fill="#0969da">LLM AGENTS</text>
+<text x="0.0" y="168" font-size="14" fill="#1f2328">MCP clients and servers, memory,</text>
+<text x="0.0" y="189" font-size="14" fill="#1f2328">browser control, approval steps</text>
+<text x="280.0" y="142" font-size="12" font-weight="600" letter-spacing="1.2" fill="#0969da">EVALUATION</text>
+<text x="280.0" y="168" font-size="14" fill="#1f2328">Test sets with known answers,</text>
+<text x="280.0" y="189" font-size="14" fill="#1f2328">simulated users, LLM judges</text>
+<text x="560.0" y="142" font-size="12" font-weight="600" letter-spacing="1.2" fill="#0969da">AI SECURITY</text>
+<text x="560.0" y="168" font-size="14" fill="#1f2328">Prompt injection, data poisoning,</text>
+<text x="560.0" y="189" font-size="14" fill="#1f2328">three papers</text>
+</svg>
