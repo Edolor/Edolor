@@ -27,7 +27,7 @@ Four projects I built alone.
 <table>
 <tr>
 <td valign="top" width="50%">
-<a href="https://www.aghoghomena.com/work/inlet-five-frameworks"><img src="assets/inlet.jpg" alt="Leaderboard: LangGraph 87.3%, Strands Agents 87.3%, Google ADK 86.7%, Microsoft Agent Framework 85.5%, CrewAI 84.8%"></a>
+<a href="https://www.aghoghomena.com/work/inlet-five-frameworks"><img src="assets/inlet-leaderboard.jpg" alt="Leaderboard: LangGraph 87.3%, Strands Agents 87.3%, Google ADK 86.7%, Microsoft Agent Framework 85.5%, CrewAI 84.8%"></a>
 <br><br>
 <b><a href="https://www.aghoghomena.com/work/inlet-five-frameworks">One agent, five frameworks</a></b>
 <br>
@@ -47,7 +47,7 @@ A desktop video editor that a model edits through the same operations a person u
 </tr>
 <tr>
 <td valign="top">
-<a href="https://namebreeder.vercel.app"><img src="assets/namebreeder.jpg" alt="Namebreeder canvas with four name cards, one being dragged onto another"></a>
+<a href="https://namebreeder.vercel.app"><img src="assets/namebreeder-canvas.jpg" alt="Namebreeder canvas with four name cards, one being dragged onto another"></a>
 <br><br>
 <b><a href="https://github.com/Edolor/namebreeder">Namebreeder</a></b> · <a href="https://namebreeder.vercel.app">try it live</a>
 <br>
@@ -70,8 +70,8 @@ My home page as a dim 3D library, built with React Three Fiber. Each piece of wo
 ## Tools
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
-  <img src="assets/tools-light.svg" width="840" alt="Agents: MCP, LangGraph, LangChain, CrewAI, Vertex AI. Data and ops: PostgreSQL, MongoDB, Docker, Kubernetes, Terraform, GitHub Actions, OpenTelemetry, Prometheus, Grafana. Languages: Python, TypeScript, C#, Go. Web: Next.js, React, Vue, FastAPI, Django, Laravel, .NET, Electron.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg">
+  <img src="assets/toolkit-light.svg" width="840" alt="Agents: MCP, LangGraph, LangChain, CrewAI, Vertex AI. Data and ops: PostgreSQL, MongoDB, Docker, Kubernetes, Terraform, GitHub Actions, OpenTelemetry, Prometheus, Grafana. Languages: Python, TypeScript, C#, Go. Web: Next.js, React, Vue, FastAPI, Django, Laravel, .NET, Electron.">
 </picture>
 
 ## Research
