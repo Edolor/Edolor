@@ -76,7 +76,7 @@ More on the last one: [agent infrastructure for an AI coding desktop app](https:
 Teams now use one LLM to grade another's work. My MSc thesis at Ontario Tech (completed 2026) asked how easily that judge can be tricked by text planted in what it is grading, and how to defend it.
 
 - *IFRS Compliance Verification: An Open Multi-LLM Benchmark and Content-Conditioned Ensemble Classifier.* Preprint, [arXiv:2611.13595](https://arxiv.org/abs/2611.13595). I tested whether a group of LLMs can check a company's financial statements against accounting rules, and built a classifier that decides how far to trust their combined answer.
-- *A Per-Bag Suspicion-Based Bagging Strategy for Fighting Poisoning Attacks in Classification.* IEEE Privacy, Security and Trust Conference, 2025. [Paper](https://www.researchgate.net/publication/398309325_A_Per-Bag_Suspicion-Based_Bagging_Strategy_for_Fighting_Poisoning_Attacks_in_Classification). A way to train a classifier that holds up when some of its training data has been tampered with.
+- *A Per-Bag Suspicion-Based Bagging Strategy for Fighting Poisoning Attacks in Classification.* Published by IEEE, Privacy, Security and Trust Conference (PST 2025). [Paper](https://www.researchgate.net/publication/398309325_A_Per-Bag_Suspicion-Based_Bagging_Strategy_for_Fighting_Poisoning_Attacks_in_Classification). A defence for models trained on data an attacker has tampered with. One small autoencoder per class learns what clean samples look like, and a sample its own class's autoencoder reconstructs badly is less likely to be used for training. With half the labels on MNIST flipped, the ensemble still reached 98.06% accuracy.
 - A third paper, on the security of LLM judges, is under review.
 
 ## Writing
